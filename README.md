@@ -12,13 +12,13 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 21 November 2026 - To: 28 November 2026
+From: 22 November 2026 - To: 29 November 2026
 
-TypeScript                 12 hrs 33 mins  ██████░░░░░░░░░░░░░░░░░░░   24.45 %
-Vue                        11 hrs 14 mins  █████▒░░░░░░░░░░░░░░░░░░░   21.87 %
-Other                      8 hrs 11 mins   ████░░░░░░░░░░░░░░░░░░░░░   15.95 %
-Markdown                   7 hrs 52 mins   ███▓░░░░░░░░░░░░░░░░░░░░░   15.32 %
-JSON                       2 hrs 30 mins   █▒░░░░░░░░░░░░░░░░░░░░░░░   04.90 %
+TypeScript                 10 hrs 31 mins  ██████░░░░░░░░░░░░░░░░░░░   23.45 %
+Vue                        10 hrs 4 mins   █████▓░░░░░░░░░░░░░░░░░░░   22.47 %
+Other                      7 hrs 56 mins   ████▒░░░░░░░░░░░░░░░░░░░░   17.70 %
+Markdown                   6 hrs 59 mins   ████░░░░░░░░░░░░░░░░░░░░░   15.57 %
+JSON                       2 hrs 7 mins    █▒░░░░░░░░░░░░░░░░░░░░░░░   04.75 %
 ```
 
 <!--END_SECTION:waka-->
