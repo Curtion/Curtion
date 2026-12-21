@@ -12,13 +12,13 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 12 December 2026 - To: 19 December 2026
+From: 13 December 2026 - To: 20 December 2026
 
-Markdown                   10 hrs 31 mins  █████████▓░░░░░░░░░░░░░░░   38.98 %
-Other                      5 hrs 4 mins    ████▓░░░░░░░░░░░░░░░░░░░░   18.78 %
-Image (png)                1 hr 50 mins    █▓░░░░░░░░░░░░░░░░░░░░░░░   06.84 %
-Rust                       1 hr 43 mins    █▓░░░░░░░░░░░░░░░░░░░░░░░   06.37 %
-Go                         1 hr 40 mins    █▓░░░░░░░░░░░░░░░░░░░░░░░   06.18 %
+Markdown                   10 hrs 2 mins   █████████▓░░░░░░░░░░░░░░░   39.11 %
+Other                      4 hrs 19 mins   ████▒░░░░░░░░░░░░░░░░░░░░   16.84 %
+Image (png)                1 hr 50 mins    █▓░░░░░░░░░░░░░░░░░░░░░░░   07.19 %
+Rust                       1 hr 41 mins    █▓░░░░░░░░░░░░░░░░░░░░░░░   06.57 %
+Go                         1 hr 40 mins    █▓░░░░░░░░░░░░░░░░░░░░░░░   06.50 %
 ```
 
 <!--END_SECTION:waka-->
